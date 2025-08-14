@@ -1,0 +1,34 @@
+{
+  "template": "https://github.com/JoseRZapata/data-science-project-template",
+  "commit": "fff7718dc5abec939ff348f3e1e004007a51501a",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "testMLProject",
+      "repo_name": "initialTestRepository",
+      "github_username": "MRODR3O",
+      "author_name": "Manuela Rodríguez Escobar",
+      "author_email": "manuela.rodriguez@amrize.com",
+      "description": "This is a test of the ML template with GitHub connection",
+      "compatible_python_versions": "3.13",
+      "mkdocs": true,
+      "codecov": true,
+      "license": "Not open source",
+      "_copy_without_render": [
+        ".code_quality/*",
+        ".vscode/*",
+        "config/*",
+        "data/*",
+        "src/*",
+        "tests/*",
+        ".editorconfig",
+        ".pre-commit-config.yaml",
+        "codecov.yaml",
+        "docs/*"
+      ],
+      "_template": "https://github.com/JoseRZapata/data-science-project-template",
+      "_commit": "fff7718dc5abec939ff348f3e1e004007a51501a"
+    }
+  },
+  "directory": null
+}
